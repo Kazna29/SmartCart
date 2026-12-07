@@ -14,9 +14,6 @@ A minor project that groups SmartCart's customers into distinct segments using *
 7. [Business Insights](#business-insights)
 8. [Project Structure](#project-structure)
 9. [How to Run](#how-to-run)
-10. [Limitations and Future Work](#limitations-and-future-work)
-11. [Author](#author)
-
 ---
 
 ## Project Overview
